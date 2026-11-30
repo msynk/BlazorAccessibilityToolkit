@@ -1,3 +1,7 @@
+**Note**: moved to bitfoundation labs (https://github.com/bitfoundation/bitlabs)
+
+---
+
 # Blazor Accessibility Toolkit
 
 An accessibility engineering toolkit for Razor components and Blazor apps. It audits components and pages, drives them with a real keyboard, inspects focus, names, roles and states, observes live regions, snapshots the accessibility tree, and turns the results into CI-ready reports.
